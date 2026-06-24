@@ -1,0 +1,14 @@
+/* ============================================================
+   奇遇 Qiyu · Fonts
+   Cute, rounded display + warm readable body, CN + Latin pairs.
+   Loaded from Google Fonts + jsDelivr CDN.
+   ------------------------------------------------------------
+   Display : Fredoka (Latin) + ZCOOL KuaiLe (站酷快乐体, CN)
+   Body    : Nunito (Latin) + Noto Sans SC (CN)
+   Story   : LXGW WenKai (霞鹜文楷, warm brush-kai for reading)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700&family=ZCOOL+KuaiLe&display=swap');
+
+/* Warm brush-kai face for long story reading. Optional but on-brand. */
+@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css');

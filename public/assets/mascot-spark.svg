@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 124" width="120" height="124" role="img" aria-label="小奇 — the Qiyu spark mascot">
+  
+  <ellipse cx="60" cy="115" rx="30" ry="6" fill="#36323F" opacity="0.08"></ellipse>
+  
+  <path transform="translate(12,8) scale(4)" fill="#FF7A93" d="M12 0C12 6.627 6.627 12 0 12C6.627 12 12 17.373 12 24C12 17.373 17.373 12 24 12C17.373 12 12 6.627 12 0Z"></path>
+  
+  <ellipse cx="45.5" cy="63" rx="5.2" ry="3.1" fill="#FF9E73" opacity="0.6"></ellipse>
+  <ellipse cx="74.5" cy="63" rx="5.2" ry="3.1" fill="#FF9E73" opacity="0.6"></ellipse>
+  
+  <ellipse cx="52" cy="55" rx="4.4" ry="5.6" fill="#36323F"></ellipse>
+  <ellipse cx="68" cy="55" rx="4.4" ry="5.6" fill="#36323F"></ellipse>
+  <circle cx="53.6" cy="52.8" r="1.5" fill="#FFFFFF"></circle>
+  <circle cx="69.6" cy="52.8" r="1.5" fill="#FFFFFF"></circle>
+  
+  <path d="M53 65 Q60 72 67 65" stroke="#36323F" stroke-width="3.2" fill="none" stroke-linecap="round"></path>
+</svg>

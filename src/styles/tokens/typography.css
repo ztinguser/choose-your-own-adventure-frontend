@@ -1,0 +1,56 @@
+/* ============================================================
+   奇遇 Qiyu · Typography tokens
+   Rounded & bouncy display, warm readable body.
+   ============================================================ */
+
+:root {
+  /* ---- families ---- */
+  --font-display: 'Fredoka', 'ZCOOL KuaiLe', 'Noto Sans SC', system-ui, sans-serif;
+  --font-body:    'Nunito', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  --font-story:   'LXGW WenKai', 'Noto Serif SC', 'Noto Sans SC', Georgia, serif;
+  --font-mono:    'Nunito', ui-monospace, 'SFMono-Regular', monospace;
+
+  /* ---- weights ---- */
+  --weight-regular:  400;   /* @kind other */
+  --weight-medium:   500;   /* @kind other */
+  --weight-semibold: 600;   /* @kind other */
+  --weight-bold:     700;   /* @kind other */
+  --weight-extra:    800;   /* @kind other */
+
+  /* ---- type sizes ---- */
+  --display-xl: 56px;
+  --display-lg: 44px;
+  --display-md: 34px;
+  --title-lg: 28px;
+  --title-md: 22px;
+  --title-sm: 18px;
+  --body-lg: 18px;
+  --body-md: 16px;
+  --body-sm: 14px;
+  --label-lg: 16px;
+  --label-md: 14px;
+  --label-sm: 12px;
+  --caption:  12px;
+
+  /* ---- line-heights ---- */
+  --display-xl-lh: 1.05;   /* @kind other */
+  --display-lg-lh: 1.08;   /* @kind other */
+  --display-md-lh: 1.15;   /* @kind other */
+  --title-lg-lh: 1.2;      /* @kind other */
+  --title-md-lh: 1.25;     /* @kind other */
+  --title-sm-lh: 1.35;     /* @kind other */
+  --body-lg-lh: 1.65;      /* @kind other */
+  --body-md-lh: 1.6;       /* @kind other */
+  --body-sm-lh: 1.55;      /* @kind other */
+  --label-lg-lh: 1.2;      /* @kind other */
+  --label-md-lh: 1.2;      /* @kind other */
+  --label-sm-lh: 1.2;      /* @kind other */
+  --caption-lh: 1.45;      /* @kind other */
+  --story-lh: 1.9;         /* @kind other */
+
+  /* ---- letter-spacing ---- */
+  --tracking-tight:  -0.01em;   /* @kind other */
+  --tracking-normal: 0;         /* @kind other */
+  --tracking-wide:   0.02em;    /* @kind other */
+  --tracking-caps:   0.08em;    /* @kind other */
+}

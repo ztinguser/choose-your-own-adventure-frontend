@@ -1,0 +1,151 @@
+/* ============================================================
+   奇遇 Qiyu · Color tokens
+   "白色可爱风" — airy white surfaces + soft candy pastels.
+   Warm, plum-tinted neutrals (never cold gray, never pure black).
+   ============================================================ */
+
+:root {
+  /* ---- Brand: Coral / 草莓珊瑚 (warm friendly pink) ---- */
+  --coral-50:  #FFF1F3;
+  --coral-100: #FFE0E6;
+  --coral-200: #FFC2CD;
+  --coral-300: #FF9DAE;
+  --coral-400: #FF7A93;   /* brand base */
+  --coral-500: #FB5C7B;   /* hover / strong */
+  --coral-600: #E84266;   /* active / pressed */
+  --coral-700: #C32F50;
+
+  /* ---- Secondary: Sky / 天空蓝 ---- */
+  --sky-50:  #EFF8FF;
+  --sky-100: #DBEEFF;
+  --sky-200: #BBDDFF;
+  --sky-300: #8FC8FF;
+  --sky-400: #62B0FB;
+  --sky-500: #3D97F0;
+  --sky-600: #2B7FD6;
+
+  /* ---- Mint / 薄荷 (success · winning ending) ---- */
+  --mint-50:  #ECFBF4;
+  --mint-100: #D2F5E5;
+  --mint-200: #A8EBCD;
+  --mint-300: #71D9AE;
+  --mint-400: #45C690;
+  --mint-500: #2BAE79;
+  --mint-600: #1F8F63;
+
+  /* ---- Butter / 奶油黄 (warning · highlight) ---- */
+  --butter-50:  #FFF8E6;
+  --butter-100: #FFEFC2;
+  --butter-200: #FFE08A;
+  --butter-300: #FFCE4D;
+  --butter-400: #FBB924;
+  --butter-500: #ED9F00;
+
+  /* ---- Lavender / 薰衣草 (accent · magic) ---- */
+  --lavender-50:  #F5F2FF;
+  --lavender-100: #EAE3FF;
+  --lavender-200: #D6C9FF;
+  --lavender-300: #BCA6FF;
+  --lavender-400: #A283FB;
+  --lavender-500: #8A66EE;
+
+  /* ---- Peach / 蜜桃 (accent) ---- */
+  --peach-100: #FFE9DD;
+  --peach-200: #FFD3BD;
+  --peach-300: #FFC4A3;
+  --peach-400: #FF9E73;
+
+  /* ---- Danger / 警示红 (losing ending · destructive) ---- */
+  --danger-50:  #FFF0EF;
+  --danger-100: #FFDAD7;
+  --danger-300: #FF9E97;
+  --danger-400: #FF6B6B;
+  --danger-500: #ED4F4F;
+  --danger-600: #D13838;
+
+  /* ---- Neutrals / 墨色 — warm plum-tinted ink ---- */
+  --ink-900: #36323F;   /* primary text (soft warm near-black) */
+  --ink-800: #46414F;
+  --ink-700: #5A5466;
+  --ink-600: #736D80;   /* secondary text */
+  --ink-500: #938DA0;   /* muted · placeholder */
+  --ink-400: #B4AFC0;
+  --ink-300: #D6D1DF;   /* strong border */
+  --ink-200: #E8E3EE;   /* default border */
+  --ink-150: #F0ECF3;   /* hairline / divider */
+  --ink-100: #F6F3F8;   /* subtle fill / track */
+  --ink-50:  #FBFAFC;   /* faint tint */
+  --white:   #FFFFFF;
+
+  /* warm whites for the airy "cute" canvas */
+  --cream:    #FFFCFA;
+  --bg-warm:  #FFF9F7;
+  --bg-blush: #FFF7FA;   /* faintest pink wash */
+
+  /* ============================================================
+     Semantic aliases — use THESE in components.
+     ============================================================ */
+
+  /* text */
+  --text-strong:   var(--ink-900);
+  --text-body:     var(--ink-800);
+  --text-muted:    var(--ink-600);
+  --text-subtle:   var(--ink-500);
+  --text-disabled: var(--ink-400);
+  --text-on-brand: var(--white);
+  --text-link:     var(--coral-600);
+
+  /* surfaces */
+  --surface-app:    var(--bg-warm);
+  --surface-card:   var(--white);
+  --surface-raised: var(--white);
+  --surface-sunken: var(--ink-100);
+  --surface-hover:  var(--ink-50);
+  --surface-overlay: rgba(54, 50, 63, 0.32);
+
+  /* borders */
+  --border-subtle:  var(--ink-150);
+  --border-default: var(--ink-200);
+  --border-strong:  var(--ink-300);
+
+  /* brand */
+  --brand:        var(--coral-400);
+  --brand-hover:  var(--coral-500);
+  --brand-active: var(--coral-600);
+  --brand-soft:   var(--coral-100);
+  --brand-tint:   var(--coral-50);
+  --brand-on:     var(--white);
+
+  /* secondary */
+  --secondary:      var(--sky-400);
+  --secondary-soft: var(--sky-100);
+  --secondary-tint: var(--sky-50);
+
+  /* accents (option-card variety, decoration) */
+  --accent-mint:     var(--mint-400);
+  --accent-butter:   var(--butter-400);
+  --accent-lavender: var(--lavender-400);
+  --accent-peach:    var(--peach-400);
+  --accent-sky:      var(--sky-400);
+
+  /* semantic status */
+  --success:       var(--mint-500);
+  --success-soft:  var(--mint-100);
+  --success-tint:  var(--mint-50);
+  --warning:       var(--butter-500);
+  --warning-soft:  var(--butter-100);
+  --warning-tint:  var(--butter-50);
+  --danger:        var(--danger-500);
+  --danger-soft:   var(--danger-100);
+  --danger-tint:   var(--danger-50);
+  --info:          var(--sky-500);
+  --info-soft:     var(--sky-100);
+  --info-tint:     var(--sky-50);
+
+  /* story-meaning aliases */
+  --ending-win:    var(--mint-400);
+  --ending-lose:   var(--danger-400);
+
+  /* focus ring */
+  --focus-ring: rgba(255, 122, 147, 0.45);
+}
